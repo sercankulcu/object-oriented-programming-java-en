@@ -6,7 +6,7 @@ import java.util.concurrent.locks.ReentrantLock;
 // Livelock and starvation: a fair lock keeps the order; a tryLock timeout and a random
 // wait keep the threads from always backing off at the same moment (livelock).
 public class Livelock {
-	static final Lock lock = new ReentrantLock();
+	static final Lock lock = new ReentrantLock(true);  // fair
 	static final Random rnd = new Random(42);
 	static int done = 0;
 
@@ -35,8 +35,7 @@ public class Livelock {
 	}
 
 	public static void main(String[] args) throws InterruptedException {
-		Lock fair = new ReentrantLock(true);  // fair
-		System.out.println("fair? " + ((ReentrantLock) fair).isFair());   // fair? true
+		System.out.println("fair? " + ((ReentrantLock) lock).isFair());   // fair? true
 
 		Thread t1 = new Thread(Livelock::work);
 		Thread t2 = new Thread(Livelock::work);

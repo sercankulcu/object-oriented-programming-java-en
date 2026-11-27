@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class MedianCalculation {
 
 	static void run(String input) {
-		// size and array are read as in AverageCalculation
+		// size and array are read as in Average
 		Scanner scanner = new Scanner(input);
 		int size = scanner.nextInt();
 		double[] arr = new double[size];

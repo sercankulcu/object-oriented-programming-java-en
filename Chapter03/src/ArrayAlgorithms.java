@@ -6,8 +6,8 @@ public class ArrayAlgorithms {
 
 	// Linear Search
 	static boolean linearSearch(int[] arr, int target) {
-		for (int element : arr) {
-			if (element == target) {
+		for (int item : arr) {
+			if (item == target) {
 				return true;
 			}
 		}
@@ -32,10 +32,10 @@ public class ArrayAlgorithms {
 
 	// Matching: every pair is compared, n x m comparisons
 	static void match(int[] arr1, int[] arr2) {
-		for (int element1 : arr1) {
-			for (int element2 : arr2) {
-				if (element1 == element2) {
-					System.out.println("Match: " + element1);
+		for (int e1 : arr1) {
+			for (int e2 : arr2) {
+				if (e1 == e2) {
+					System.out.println("Match: " + e1);
 				}
 			}
 		}
@@ -119,8 +119,8 @@ public class ArrayAlgorithms {
 		// Searching for a particular element in an array
 		int key = 30;
 		boolean found = false;
-		for (int element : arr) {
-			if (element == key) {
+		for (int item : arr) {
+			if (item == key) {
 				found = true;
 				break;
 			}

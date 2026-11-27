@@ -98,7 +98,7 @@ public class DefaultMethods {
 		Cart cart = new Cart();
 		System.out.println(cart.isEmpty());                        // true
 		cart.add("apple");
-		cart.add("pear");
+		cart.add("cherry");
 		System.out.println(cart.size() + " " + cart.isEmpty());    // 2 false
 		cart.remove("apple");
 		System.out.println(cart.size());                           // 1

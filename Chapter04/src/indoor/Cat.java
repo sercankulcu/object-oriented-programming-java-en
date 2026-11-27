@@ -9,7 +9,7 @@ public class Cat extends Animal {
 	public Cat(String name) { super(name); }
 	public void sleep() {
 		// protected field: allowed
-		System.out.println(name + " is sleeping.");
+		System.out.println(name + " sleeps.");
 		// health += 5;  // private: error
 		// compile error: health has private access in Animal
 		heal(5);   // protected method
@@ -28,7 +28,7 @@ public class Cat extends Animal {
 	public static void main(String[] args) {
 		Cat cat = new Cat("Mavi");
 		cat.sleep();
-		// Mavi is sleeping.
+		// Mavi sleeps.
 		// Health: 105.0
 		cat.compare(new Cat("Tekir"), new Animal("Karabaş"));
 		// Mavi
@@ -38,7 +38,7 @@ public class Cat extends Animal {
 }
 
 /* Expected output:
-Mavi is sleeping.
+Mavi sleeps.
 Health: 105.0
 Mavi
 Tekir

@@ -65,7 +65,7 @@ public class ArrayBasics {
 		int[] grades = {70, 85, 90};
 		// Classic for: we have the index
 		for (int i = 0; i < grades.length; i++) {
-			System.out.println(i + ". grade: " + grades[i]);   // 0. grade: 70 / 1. grade: 85 / 2. grade: 90
+			System.out.println("grade " + i + ": " + grades[i]);   // grade 0: 70 / grade 1: 85 / grade 2: 90
 		}
 		// for-each: only the values
 		int sum = 0;
@@ -226,9 +226,9 @@ public class ArrayBasics {
 10 20 5
 25 50
 5 5 3 3 8
-0. grade: 70
-1. grade: 85
-2. grade: 90
+grade 0: 70
+grade 1: 85
+grade 2: 90
 Sum: 245
 Sum: 230
 60 95

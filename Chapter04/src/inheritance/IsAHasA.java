@@ -15,7 +15,7 @@ public class IsAHasA {
 		private int horsepower;
 		public Engine(int horsepower) { this.horsepower = horsepower; }
 		public void start() {
-			System.out.println("Engine started: " + horsepower + " HP");
+			System.out.println("Engine started: " + horsepower + " hp");
 		}
 	}
 
@@ -52,21 +52,21 @@ public class IsAHasA {
 
 	public static void main(String[] args) {
 		new Car(110).drive();
-		// Engine started: 110 HP
+		// Engine started: 110 hp
 		// Speed: 50 km/h
 
 		ElectricCar e = new ElectricCar(150);
 		e.charge();    // Charging.
 		e.drive();
-		// Engine started: 150 HP
+		// Engine started: 150 hp
 		// Speed: 50 km/h
 	}
 }
 
 /* Expected output:
-Engine started: 110 HP
+Engine started: 110 hp
 Speed: 50 km/h
 Charging.
-Engine started: 150 HP
+Engine started: 150 hp
 Speed: 50 km/h
 */

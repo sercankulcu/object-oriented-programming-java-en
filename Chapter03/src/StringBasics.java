@@ -24,12 +24,12 @@ public class StringBasics {
 		char[] letters = {'J', 'a', 'v', 'a'};
 		String s1 = new String(letters);  // char[]
 		String s2 = String.valueOf(42);   // from a number
-		String s3 = "Giresun".concat(" Üni.");
+		String s3 = "Giresun".concat(" Uni.");
 		System.out.println(s0);                                // Giresun
-		System.out.println(s1 + " " + s2 + " " + s3);          // Java 42 Giresun Üni.
+		System.out.println(s1 + " " + s2 + " " + s3);          // Java 42 Giresun Uni.
 
-		System.out.println("Total: " + 3 + 5);                 // Total: 35
-		System.out.println("Total: " + (3 + 5));               // Total: 8
+		System.out.println("Sum: " + 3 + 5);                 // Sum: 35
+		System.out.println("Sum: " + (3 + 5));               // Sum: 8
 		System.out.println(3 + 5 + " apples");                 // 8 apples
 		System.out.println('a' + 'b' + "c");                   // 195c
 		System.out.println("" + 'a' + 'b');                    // ab
@@ -73,9 +73,9 @@ public class StringBasics {
 		String word = scanner.nextLine();
 		for (int i = 0; i < word.length(); i += 2) {
 			char letter = word.charAt(i);
-			System.out.println((i + 1) + ". letter: " + letter);
+			System.out.println("Letter " + (i + 1) + ": " + letter);
 		}
-		// Enter a word: 1. letter: G / 3. letter: r / 5. letter: s / 7. letter: n
+		// Enter a word: Letter 1: G / Letter 3: r / Letter 5: s / Letter 7: n
 		scanner.close();
 	}
 
@@ -187,9 +187,9 @@ Tarkan
 Mustafa Sandal
 (3, 5)
 Giresun
-Java 42 Giresun Üni.
-Total: 35
-Total: 8
+Java 42 Giresun Uni.
+Sum: 35
+Sum: 8
 8 apples
 195c
 ab
@@ -201,10 +201,10 @@ n
 115
 s
 java.lang.StringIndexOutOfBoundsException: Index 4 out of bounds for length 4
-Enter a word: 1. letter: G
-3. letter: r
-5. letter: s
-7. letter: n
+Enter a word: Letter 1: G
+Letter 3: r
+Letter 5: s
+Letter 7: n
 5 16
 Program | Programming
 java programming | JAVA PROGRAMMING

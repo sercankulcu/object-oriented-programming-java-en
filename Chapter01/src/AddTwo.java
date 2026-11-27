@@ -1,8 +1,8 @@
 import java.util.Scanner;
 
-// Addition: reads two decimal numbers and adds them.
+// AddTwo: reads two decimal numbers and adds them.
 // Instead of the keyboard, the fixed input "3 5" is read; the input is not echoed to the screen.
-public class Addition {
+public class AddTwo {
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner("3 5");
 		System.out.print("Enter the first number: ");

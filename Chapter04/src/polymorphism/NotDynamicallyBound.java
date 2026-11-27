@@ -5,7 +5,7 @@ package polymorphism;
 public class NotDynamicallyBound {
 
 	static class Animal {
-		String kind = "mammal";
+		String kind = "animal";
 
 		static void info() {
 			System.out.println("Animal.info()");
@@ -32,7 +32,7 @@ public class NotDynamicallyBound {
 	// Field Hiding and static: Code Tracing
 	static class Trace {
 		static class Animal {
-			String kind = "mammal";
+			String kind = "animal";
 			static String info() { return "Animal.info"; }
 			String introduce() { return "I am a " + kind; }
 		}
@@ -47,12 +47,12 @@ public class NotDynamicallyBound {
 	@SuppressWarnings("static")
 	public static void main(String[] args) {
 		Animal h = new Dog();
-		System.out.println(h.kind);  // mammal
+		System.out.println(h.kind);  // animal
 		h.info();                    // Animal.info()
 		h.introduce();               // I am a dog
 
 		Trace.Animal h2 = new Trace.Dog();
-		System.out.println(h2.kind);                   // mammal
+		System.out.println(h2.kind);                   // animal
 		System.out.println(h2.info());                 // Animal.info
 		System.out.println(h2.introduce());            // I am a dog
 		System.out.println(((Trace.Dog) h2).kind);     // dog
@@ -60,10 +60,10 @@ public class NotDynamicallyBound {
 }
 
 /* Expected output:
-mammal
+animal
 Animal.info()
 I am a dog
-mammal
+animal
 Animal.info
 I am a dog
 dog

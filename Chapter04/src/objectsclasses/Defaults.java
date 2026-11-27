@@ -13,10 +13,10 @@ public class Defaults {
 	}
 
 	public static void main(String[] args) {
-		Point3 n = new Point3();   // default constructor
-		System.out.println(n.x + " " + n.weight);       // 0 0.0
-		System.out.println(n.visible + " " + n.name);   // false null
-		System.out.println((int) n.letter);             // 0
+		Point3 p = new Point3();   // default constructor
+		System.out.println(p.x + " " + p.weight);       // 0 0.0
+		System.out.println(p.visible + " " + p.name);   // false null
+		System.out.println((int) p.letter);             // 0
 	}
 }
 

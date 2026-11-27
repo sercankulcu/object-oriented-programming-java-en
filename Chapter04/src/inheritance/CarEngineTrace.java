@@ -13,7 +13,7 @@ public class CarEngineTrace {
 		private int hp;
 		Engine(int hp) { this.hp = hp; }
 		void start() {
-			System.out.println("Engine: " + hp + " HP");
+			System.out.println("Engine: " + hp + " hp");
 		}
 	}
 
@@ -28,12 +28,12 @@ public class CarEngineTrace {
 
 	public static void main(String[] args) {
 		new Car(90).drive();
-		// Engine: 90 HP
+		// Engine: 90 hp
 		// Speed: 50
 	}
 }
 
 /* Expected output:
-Engine: 90 HP
+Engine: 90 hp
 Speed: 50
 */

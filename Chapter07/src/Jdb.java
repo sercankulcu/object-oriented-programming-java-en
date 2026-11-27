@@ -5,11 +5,11 @@ public class Jdb { // debugging with jdb; the line numbers are the same as on th
 	}
 
 	public static void main(String[] args) {
-		int total = 0;
+		int sum = 0;
 		for (int i = 1; i <= 3; i++) {
-			total += square(i);
+			sum += square(i);
 		}
-		System.out.println("Sum: " + total);   // Sum: 14
+		System.out.println("Sum: " + sum);   // Sum: 14
 	}
 }
 // Running:   javac -g Jdb.java   and   jdb Jdb
